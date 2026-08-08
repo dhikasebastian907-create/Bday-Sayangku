@@ -1,0 +1,1079 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    color:white;
+    overflow-x:hidden;
+    background:#0f172a;
+    isolation:isolate;
+}
+
+
+/* =========================
+   🖼️ BACKGROUND FOTO
+========================= */
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    inset:-25px;
+
+    background:
+        linear-gradient(
+            rgba(15,23,42,.45),
+            rgba(15,23,42,.45)
+        ),
+        url("../images/foto1.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+    filter:blur(18px);
+
+    transform:scale(1.08);
+
+    z-index:-2;
+}
+
+
+body::after{
+
+    content:"";
+
+    position:fixed;
+
+    inset:0;
+
+    background-image:
+        url("../images/foto1.jpg");
+
+    background-size:contain;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+    z-index:-1;
+}
+
+
+/* =========================
+   🎁 LOADING
+========================= */
+
+.loading-screen{
+
+    position:fixed;
+
+    inset:0;
+
+    background:
+        linear-gradient(
+            rgba(15,23,42,.88),
+            rgba(15,23,42,.88)
+        );
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    z-index:99999;
+
+    padding:20px;
+
+}
+
+.loading-screen h1{
+
+    font-size:40px;
+
+    margin-bottom:10px;
+
+}
+
+.loading-screen h2{
+
+    color:#7dd3fc;
+
+    margin-bottom:20px;
+
+}
+
+.loading-screen p{
+
+    max-width:320px;
+
+    line-height:1.7;
+
+    opacity:.9;
+
+}
+
+
+/* =========================
+   🎁 START BUTTON
+========================= */
+
+#startBtn{
+
+    margin-top:30px;
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:40px;
+
+    background:#38bdf8;
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    box-shadow:
+        0 0 15px rgba(56,189,248,.5);
+
+    transition:.3s;
+
+}
+
+#startBtn:hover{
+
+    transform:scale(1.06);
+
+}
+
+
+/* =========================
+   💙 MAIN
+========================= */
+
+.main-content{
+
+    display:none;
+
+}
+
+
+/* =========================
+   🎂 HERO
+========================= */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:25px;
+
+}
+
+.hero-content{
+
+    max-width:750px;
+
+    animation:heroAppear 1.5s ease;
+
+}
+
+.hero h1{
+
+    font-size:42px;
+
+    margin-bottom:20px;
+
+    text-shadow:
+        0 0 15px #38bdf8,
+        0 0 35px #38bdf8;
+
+}
+
+.hero h2{
+
+    font-weight:normal;
+
+    line-height:1.6;
+
+}
+
+.quote{
+
+    margin-top:30px;
+
+    font-style:italic;
+
+    opacity:.9;
+
+    line-height:1.7;
+
+}
+
+
+/* =========================
+   🎂 CAKE
+========================= */
+
+.cake-section{
+
+    min-height:100vh;
+
+    padding:80px 20px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+}
+
+.cake-section h2{
+
+    font-size:32px;
+
+    margin-bottom:50px;
+
+}
+
+
+/* KUE */
+
+.cake{
+
+    position:relative;
+
+    width:260px;
+
+    height:230px;
+
+    margin:auto;
+
+}
+
+
+/* PIRING */
+
+.plate{
+
+    position:absolute;
+
+    bottom:15px;
+
+    left:10px;
+
+    width:240px;
+
+    height:25px;
+
+    background:#dbeafe;
+
+    border-radius:50%;
+
+    box-shadow:
+        0 8px 15px rgba(0,0,0,.35);
+
+}
+
+
+/* BADAN KUE */
+
+.cake-body{
+
+    position:absolute;
+
+    bottom:35px;
+
+    left:30px;
+
+    width:200px;
+
+    height:100px;
+
+    background:
+        linear-gradient(
+            #60a5fa,
+            #2563eb
+        );
+
+    border-radius:
+        15px 15px 25px 25px;
+
+    box-shadow:
+        0 12px 20px rgba(0,0,0,.3);
+
+}
+
+
+/* ATAS KUE */
+
+.cake-top{
+
+    position:absolute;
+
+    bottom:120px;
+
+    left:30px;
+
+    width:200px;
+
+    height:45px;
+
+    background:#bfdbfe;
+
+    border-radius:50%;
+
+    z-index:3;
+
+}
+
+
+/* KRIM */
+
+.cream{
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:25px;
+
+    background:white;
+
+    border-radius:50%;
+
+}
+
+.cream2{
+
+    top:20px;
+
+    height:20px;
+
+    background:#e0f2fe;
+
+    opacity:.9;
+
+}
+
+
+/* LILIN */
+
+.candle{
+
+    position:absolute;
+
+    bottom:155px;
+
+    left:117px;
+
+    width:26px;
+
+    height:65px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #bae6fd,
+            #38bdf8,
+            #bae6fd
+        );
+
+    border-radius:5px;
+
+    z-index:5;
+
+}
+
+
+/* API */
+
+.flame{
+
+    position:absolute;
+
+    width:22px;
+
+    height:32px;
+
+    left:2px;
+
+    top:-30px;
+
+    background:orange;
+
+    border-radius:50%;
+
+    transform:rotate(45deg);
+
+    box-shadow:
+        0 0 10px #fbbf24,
+        0 0 25px #f59e0b;
+
+    animation:
+        flicker .15s infinite alternate;
+
+}
+
+@keyframes flicker{
+
+    from{
+        transform:
+            rotate(45deg)
+            scale(1);
+    }
+
+    to{
+        transform:
+            rotate(40deg)
+            scale(1.12);
+    }
+
+}
+
+
+/* API MATI */
+
+.flame.off{
+
+    animation:none;
+
+    opacity:0;
+
+    transform:scale(0);
+
+    transition:.5s;
+
+}
+
+
+/* TEKS KUE */
+
+.cake-text{
+
+    margin-top:30px;
+
+    font-size:18px;
+
+    opacity:.9;
+
+}
+
+
+/* TOMBOL TIUP */
+
+.blow-btn{
+
+    margin-top:25px;
+
+    padding:14px 28px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#38bdf8;
+
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    box-shadow:
+        0 5px 20px rgba(0,0,0,.25);
+
+    transition:.3s;
+
+}
+
+.blow-btn:hover{
+
+    transform:scale(1.08);
+
+}
+
+
+/* HARAPAN */
+
+.wish-text{
+
+    margin-top:25px;
+
+    font-size:18px;
+
+    color:#bae6fd;
+
+    opacity:0;
+
+    transform:translateY(15px);
+
+    transition:1s;
+
+}
+
+.wish-text.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+
+/* =========================
+   🎆 FIREWORKS
+========================= */
+
+.fireworks{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    z-index:9999;
+
+    overflow:hidden;
+
+    display:none;
+
+}
+
+.firework{
+
+    position:absolute;
+
+    animation:
+        fireworkPop
+        1.5s
+        ease-out
+        forwards;
+
+}
+
+@keyframes fireworkPop{
+
+    0%{
+
+        opacity:0;
+
+        transform:scale(0)
+                   rotate(0deg);
+
+    }
+
+    30%{
+
+        opacity:1;
+
+        transform:scale(1.4)
+                   rotate(10deg);
+
+    }
+
+    70%{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+    100%{
+
+        opacity:0;
+
+        transform:
+            scale(1.8)
+            translateY(-30px);
+
+    }
+
+}
+
+
+/* =========================
+   📸 MEMORY - SMOOTH
+========================= */
+
+.memory-show{
+    display:none;
+    width:100%;
+    min-height:100vh;
+    padding:70px 20px;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.memory-show h2{
+    font-size:32px;
+    margin-bottom:30px;
+
+    text-shadow:
+        0 0 10px #38bdf8,
+        0 0 25px #38bdf8;
+}
+
+
+/* =========================
+   FOTO
+========================= */
+
+.memory-photo{
+    position:relative;
+
+    width:90%;
+    max-width:380px;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    background:rgba(15,23,42,.5);
+
+    box-shadow:
+        0 0 25px rgba(56,189,248,.5),
+        0 10px 40px rgba(0,0,0,.5);
+
+    opacity:1;
+
+    transition:
+        opacity 1.2s ease,
+        transform 1.2s ease;
+}
+
+
+/* FOTO */
+
+.memory-photo img{
+
+    width:100%;
+    height:auto;
+
+    display:block;
+
+    border-radius:25px;
+
+    opacity:1;
+
+    transition:
+        opacity 1.2s ease-in-out,
+        transform 1.2s ease-in-out;
+
+    transform:scale(1);
+
+}
+
+
+/* Saat ganti foto */
+
+.memory-photo.fade-out{
+
+    opacity:0;
+
+    transform:scale(.98);
+
+}
+
+
+/* Caption */
+
+#memoryCaption{
+
+    margin-top:20px;
+
+    max-width:380px;
+
+    font-size:18px;
+
+    line-height:1.6;
+
+    opacity:.9;
+
+    transition:
+        opacity .8s ease,
+        transform .8s ease;
+
+}
+
+
+/* Counter */
+
+.memory-counter{
+
+    margin-top:12px;
+
+    font-size:14px;
+
+    opacity:.65;
+
+}
+
+
+/* HP */
+
+@media(max-width:768px){
+
+    .memory-show h2{
+
+        font-size:27px;
+
+    }
+
+    .memory-photo{
+
+        width:92%;
+
+        max-width:360px;
+
+    }
+
+    #memoryCaption{
+
+        font-size:16px;
+
+    }
+
+}
+
+/* =========================
+   💌 LETTER
+========================= */
+
+.letter{
+
+    min-height:100vh;
+
+    padding:80px 25px;
+
+    text-align:center;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+}
+
+.letter h2{
+
+    margin-bottom:25px;
+
+    font-size:34px;
+
+}
+
+.letter p{
+
+    max-width:700px;
+
+    margin:18px auto;
+
+    line-height:1.9;
+
+    font-size:18px;
+
+}
+
+.letter h3{
+
+    margin-top:35px;
+
+    color:#7dd3fc;
+
+    font-size:30px;
+
+    text-shadow:
+        0 0 15px #38bdf8;
+
+}
+
+
+/* =========================
+   ✨ HERO ANIMATION
+========================= */
+
+@keyframes heroAppear{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(25px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/* =========================
+   📱 HP
+========================= */
+
+@media(max-width:768px){
+
+    .hero h1{
+
+        font-size:30px;
+
+    }
+
+    .hero h2{
+
+        font-size:19px;
+
+    }
+
+    .cake-section h2{
+
+        font-size:27px;
+
+    }
+
+    .cake{
+
+        transform:scale(.9);
+
+    }
+
+    .memory-show h2{
+
+        font-size:27px;
+
+    }
+
+    .memory-photo{
+
+        width:92%;
+
+        max-width:360px;
+
+    }
+
+    #memoryCaption{
+
+        font-size:16px;
+
+    }
+
+    .letter h2{
+
+        font-size:28px;
+
+    }
+
+    .letter p{
+
+        font-size:16px;
+
+    }
+
+}
+/* =========================
+   💌 SURAT UNTUK INDAH
+========================= */
+
+.letter-line{
+    opacity:0;
+    transform:translateY(35px);
+    transition:
+        opacity 1.2s ease,
+        transform 1.2s ease;
+}
+
+.letter-line.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+.letter .special{
+    margin-top:35px;
+    font-size:20px;
+}
+
+.letter h3.letter-line{
+    transition-duration:1.5s;
+}
+
+.letter h2.letter-line{
+    transition-duration:1.5s;
+}
+/* =========================
+   💙 ENDING
+========================= */
+
+.ending{
+    min-height:100vh;
+
+    padding:80px 25px;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    opacity:0;
+    transform:translateY(40px);
+
+    transition:
+        opacity 2s ease,
+        transform 2s ease;
+}
+
+.ending.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+.ending-heart{
+    font-size:70px;
+
+    animation:
+        heartBeat 1.5s infinite;
+}
+
+@keyframes heartBeat{
+
+    0%,100%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.18);
+    }
+
+}
+
+.ending h2{
+    margin-top:25px;
+
+    font-size:34px;
+
+    text-shadow:
+        0 0 10px #38bdf8,
+        0 0 25px #38bdf8;
+}
+
+.ending p{
+    max-width:600px;
+
+    margin-top:20px;
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    opacity:.9;
+}
+
+.ending h3{
+    margin-top:40px;
+
+    font-size:30px;
+
+    color:#bae6fd;
+
+    text-shadow:
+        0 0 10px #38bdf8;
+}
+
+.ending-name{
+    font-size:22px !important;
+
+    margin-top:15px !important;
+}
+
+.ending-stars{
+    margin-top:35px;
+
+    font-size:25px;
+
+    animation:
+        starsFloat 2s ease-in-out infinite;
+}
+
+@keyframes starsFloat{
+
+    0%,100%{
+        transform:translateY(0);
+        opacity:.7;
+    }
+
+    50%{
+        transform:translateY(-10px);
+        opacity:1;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .ending h2{
+        font-size:28px;
+    }
+
+    .ending h3{
+        font-size:25px;
+    }
+
+    .ending p{
+        font-size:16px;
+    }
+
+}
